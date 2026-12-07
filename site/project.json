@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/fwdtech",
+  "branch": "main",
+  "title": "FwdTech",
+  "description": "Tech news site for startups, companies and industry trends, built in React.",
+  "accent": "#1c64f2",
+  "app": "https://sairohitp.github.io/fwdtech/"
+}
