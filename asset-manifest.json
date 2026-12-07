@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/fwdtech/static/css/main.f4e79ef9.chunk.css",
+    "main.js": "/fwdtech/static/js/main.c9ecbf9c.chunk.js",
+    "main.js.map": "/fwdtech/static/js/main.c9ecbf9c.chunk.js.map",
+    "runtime-main.js": "/fwdtech/static/js/runtime-main.6f500ea8.js",
+    "runtime-main.js.map": "/fwdtech/static/js/runtime-main.6f500ea8.js.map",
+    "static/js/2.c4be4edf.chunk.js": "/fwdtech/static/js/2.c4be4edf.chunk.js",
+    "static/js/2.c4be4edf.chunk.js.map": "/fwdtech/static/js/2.c4be4edf.chunk.js.map",
+    "index.html": "/fwdtech/index.html",
+    "precache-manifest.51168ea0010eaa1adce248456a12caa9.js": "/fwdtech/precache-manifest.51168ea0010eaa1adce248456a12caa9.js",
+    "service-worker.js": "/fwdtech/service-worker.js",
+    "static/css/main.f4e79ef9.chunk.css.map": "/fwdtech/static/css/main.f4e79ef9.chunk.css.map",
+    "static/js/2.c4be4edf.chunk.js.LICENSE.txt": "/fwdtech/static/js/2.c4be4edf.chunk.js.LICENSE.txt",
+    "static/media/image1.webp": "/fwdtech/static/media/image1.6071664b.webp",
+    "static/media/image10.webp": "/fwdtech/static/media/image10.7de8af27.webp",
+    "static/media/image11.webp": "/fwdtech/static/media/image11.30e97615.webp",
+    "static/media/image2.webp": "/fwdtech/static/media/image2.c8a42079.webp",
+    "static/media/image3.webp": "/fwdtech/static/media/image3.d4ac9013.webp",
+    "static/media/image4.webp": "/fwdtech/static/media/image4.a52a00f0.webp",
+    "static/media/image5.webp": "/fwdtech/static/media/image5.0923f904.webp",
+    "static/media/image6.webp": "/fwdtech/static/media/image6.add64372.webp",
+    "static/media/image7.webp": "/fwdtech/static/media/image7.d2dd3241.webp",
+    "static/media/image8.webp": "/fwdtech/static/media/image8.7cf4e5e0.webp",
+    "static/media/image9.webp": "/fwdtech/static/media/image9.a16d0a5a.webp"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.6f500ea8.js",
+    "static/js/2.c4be4edf.chunk.js",
+    "static/css/main.f4e79ef9.chunk.css",
+    "static/js/main.c9ecbf9c.chunk.js"
+  ]
+}
